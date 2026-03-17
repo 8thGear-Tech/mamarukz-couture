@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mamarukz Couture</title>
+<link rel="icon" type="image/png" href="./images/Mamarukz Couture Logo.jpeg">
+<link rel="stylesheet" href="main.css">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <a href="#" class="nav-logo">
+    <img src="./images/Mamarukz_Couture_Logo-removebg-preview.png" alt="Mamarukz Couture Logo">
+  </a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#collections">Collections</a></li>
+    <li><a href="#founder">Our Story</a></li>
+    <li><a href="#why">Why Us</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a href="https://wa.me/2348074000290" target="_blank" class="nav-cta">Chat Us</a></li>
+  </ul>
+  <div class="hamburger" onclick="toggleMenu(this)">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="hero-tag">Abuja's Premier Fashion House</div>
+    <h1 class="hero-title">
+      Outfits that restore<br>
+      <em>confidence</em> in<br>
+      every woman.
+    </h1>
+    <div class="hero-subtitle">Excellence in Every Stitch</div>
+    <p class="hero-desc">
+      A ready-to-wear fashion brand specializing in premium gowns and bespoke corporate wear that is inspired by creativity, tailored to your body.
+    </p>
+    <div class="hero-buttons">
+      <a href="#collections" class="btn-primary">Browse Collections</a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="hero-logo-display">
+      <img src="./images/young_corporate_dress_5-removebg-preview (1).png" alt="Mamarukz Couture">
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <span class="section-tag">Who We Are</span>
+  <h2 class="section-title">What We Do</h2>
+  <div class="section-divider center"></div>
+  <div class="about-grid fade-up">
+    <div class="about-card">
+      <div class="about-card-icon">✂️</div>
+      <h3>Premium Craftsmanship</h3>
+      <p>Mamarukz couture is a ready-to-wear fashion brand, specializing in premium gown and bespoke corporate wears. We are focusing on designs that are inspired by creativity, tailored to women's body structure.</p>
+    </div>
+    <div class="about-card">
+      <div class="about-card-icon">👗</div>
+      <h3>Designed for Her Body</h3>
+      <p>We focus on creating designs carefully structured to complement and enhance the natural contours of the female body ensuring refined fit, comfort, and confidence.</p>
+    </div>
+    <div class="about-card">
+      <div class="about-card-icon">🌟</div>
+      <h3>Timeless Elegance</h3>
+      <p>We blend contemporary fashion with timeless elegance to deliver versatile pieces for professional, formal, and lifestyle settings that reflect excellence, individuality, and style in every garment.</p>
+    </div>
+  </div>
+</section>
+
+<!-- COLLECTIONS -->
+<section class="collections" id="collections">
+  <div class="collections-header">
+    <div>
+      <span class="section-tag">Our Designs</span>
+      <h2 class="section-title">Browse Collections</h2>
+      <div class="section-divider"></div>
+    </div>
+  </div>
+
+  <div class="collection-tabs">
+    <button class="tab-btn active" onclick="showCollection('all', this)">All Pieces</button>
+    <button class="tab-btn" onclick="showCollection('corporate', this)">The Young Corporate Dress</button>
+    <button class="tab-btn" onclick="showCollection('professional', this)">The Classy Professional Dress</button>
+    <button class="tab-btn" onclick="showCollection('mum', this)">The Chic Mum Dress</button>
+  </div>
+
+  <!-- ALL PIECES — all images shown directly in the grid -->
+  <div class="collection-grid" id="col-all">
+
+    <!-- ── Young Corporate Dress ── -->
+    <div class="collection-section-label" data-col="corporate">
+      <span>The Young Corporate Dress</span>
+      <div class="collection-section-line"></div>
+    </div>
+
+    <div class="product-card" data-col="corporate" onclick="openGallery('corporate')">
+      <img src="./images/young corporate dress 1.jpg" alt="Young Corporate Dress" onerror="this.src='https://via.placeholder.com/400x533/543c54/ffffff?text=Corporate+Dress'">
+      <div class="product-overlay">
+        <div class="product-name">Young Corporate Dress</div>
+        <div class="product-tag">Corporate · Professional</div>
+        <a href="https://wa.me/2348074000290?text=Hi!%20I'm%20interested%20in%20The%20Young%20Corporate%20Dress" target="_blank" class="product-shop-btn" onclick="event.stopPropagation()">Shop Now →</a>
+      </div>
+    </div>
+    <div class="product-card" data-col="corporate" onclick="openGallery('corporate')">
+      <img src="./images/young corporate dress 2.png" alt="Young Corporate Dress" onerror="this.src='https://via.placeholder.com/400x533/543c54/ffffff?text=Corporate+Dress'">
+      <div class="product-overlay">
+        <div class="product-name">Young Corporate Dress</div>
+        <div class="product-tag">Corporate · Professional</div>
+        <a href="https://wa.me/2348074000290?text=Hi!%20I'm%20interested%20in%20The%20Young%20Corporate%20Dress" target="_blank" class="product-shop-btn" onclick="event.stopPropagation()">Shop Now →</a>
+      </div>
+    </div>
+    <div class="product-card" data-col="corporate" onclick="openGallery('corporate')">
+      <img src="./images/young corporate dress 3 copy.png" alt="Young Corporate Dress" onerror="this.src='https://via.placeholder.com/400x533/543c54/ffffff?text=Corporate+Dress'">
+      <div class="product-overlay">
+        <div class="product-name">Young Corporate Dress</div>
+        <div class="product-tag">Corporate · Professional</div>
+        <a href="https://wa.me/2348074000290?text=Hi!%20I'm%20interested%20in%20The%20Young%20Corporate%20Dress" target="_blank" class="product-shop-btn" onclick="event.stopPropagation()">Shop Now →</a>
+      </div>
+    </div>
+    <div class="product-card" data-col="corporate" onclick="openGallery('corporate')">
+      <img src="./images/young corporate dress 4.png" alt="Young Corporate Dress" onerror="this.src='https://via.placeholder.com/400x533/543c54/ffffff?text=Corporate+Dress'">
+      <div class="product-overlay">
+        <div class="product-name">Young Corporate Dress</div>
+        <div class="product-tag">Corporate · Professional</div>
+        <a href="https://wa.me/2348074000290?text=Hi!%20I'm%20interested%20in%20The%20Young%20Corporate%20Dress" target="_blank" class="product-shop-btn" onclick="event.stopPropagation()">Shop Now →</a>
+      </div>
+    </div>
+    <div class="product-card" data-col="corporate" onclick="openGallery('corporate')">
+      <img src="./images/young corporate dress 5.png" alt="Young Corporate Dress" onerror="this.src='https://via.placeholder.com/400x533/543c54/ffffff?text=Corporate+Dress'">
+      <div class="product-overlay">
+        <div class="product-name">Young Corporate Dress</div>
+        <div class="product-tag">Corporate · Professional</div>
+        <a href="https://wa.me/2348074000290?text=Hi!%20I'm%20interested%20in%20The%20Young%20Corporate%20Dress" target="_blank" class="product-shop-btn" onclick="event.stopPropagation()">Shop Now →</a>
+      </div>
+    </div>
+
+    <!-- ── Classy Professional Dress ── -->
+    <div class="collection-section-label" data-col="professional">
+      <span>The Classy Professional Dress</span>
+      <div class="collection-section-line"></div>
+    </div>
+
+    <div class="product-card" data-col="professional" onclick="openGallery('professional')">
+      <img src="./images/classy professional dress (1).png" alt="Classy Professional Dress" onerror="this.src='https://via.placeholder.com/400x533/6c3468/ffffff?text=Professional+Dress'">
+      <div class="product-overlay">
+        <div class="product-name">Classy Professional Dress</div>
+        <div class="product-tag">Formal · Bespoke</div>
+        <a href="https://wa.me/2348074000290?text=Hi!%20I'm%20interested%20in%20The%20Classy%20Professional%20Dress" target="_blank" class="product-shop-btn" onclick="event.stopPropagation()">Shop Now →</a>
+      </div>
+    </div>
+    <div class="product-card" data-col="professional" onclick="openGallery('professional')">
+      <img src="./images/classy professional dress (2).png" alt="Classy Professional Dress" onerror="this.src='https://via.placeholder.com/400x533/6c3468/ffffff?text=Professional+Dress'">
+      <div class="product-overlay">
+        <div class="product-name">Classy Professional Dress</div>
+        <div class="product-tag">Formal · Bespoke</div>
+        <a href="https://wa.me/2348074000290?text=Hi!%20I'm%20interested%20in%20The%20Classy%20Professional%20Dress" target="_blank" class="product-shop-btn" onclick="event.stopPropagation()">Shop Now →</a>
+      </div>
+    </div>
+    <div class="product-card" data-col="professional" onclick="openGallery('professional')">
+      <img src="./images/classy professional dress (3).png" alt="Classy Professional Dress" onerror="this.src='https://via.placeholder.com/400x533/6c3468/ffffff?text=Professional+Dress'">
+      <div class="product-overlay">
+        <div class="product-name">Classy Professional Dress</div>
+        <div class="product-tag">Formal · Bespoke</div>
+        <a href="https://wa.me/2348074000290?text=Hi!%20I'm%20interested%20in%20The%20Classy%20Professional%20Dress" target="_blank" class="product-shop-btn" onclick="event.stopPropagation()">Shop Now →</a>
+      </div>
+    </div>
+    <div class="product-card" data-col="professional" onclick="openGallery('professional')">
+      <img src="./images/classy professional dress 4.png" alt="Classy Professional Dress" onerror="this.src='https://via.placeholder.com/400x533/6c3468/ffffff?text=Professional+Dress'">
+      <div class="product-overlay">
+        <div class="product-name">Classy Professional Dress</div>
+        <div class="product-tag">Formal · Bespoke</div>
+        <a href="https://wa.me/2348074000290?text=Hi!%20I'm%20interested%20in%20The%20Classy%20Professional%20Dress" target="_blank" class="product-shop-btn" onclick="event.stopPropagation()">Shop Now →</a>
+      </div>
+    </div>
+    <div class="product-card" data-col="professional" onclick="openGallery('professional')">
+      <img src="./images/classy professional dress 5.png" alt="Classy Professional Dress" onerror="this.src='https://via.placeholder.com/400x533/6c3468/ffffff?text=Professional+Dress'">
+      <div class="product-overlay">
+        <div class="product-name">Classy Professional Dress</div>
+        <div class="product-tag">Formal · Bespoke</div>
+        <a href="https://wa.me/2348074000290?text=Hi!%20I'm%20interested%20in%20The%20Classy%20Professional%20Dress" target="_blank" class="product-shop-btn" onclick="event.stopPropagation()">Shop Now →</a>
+      </div>
+    </div>
+    <div class="product-card" data-col="professional" onclick="openGallery('professional')">
+      <img src="./images/classy professional dress 6.png" alt="Classy Professional Dress" onerror="this.src='https://via.placeholder.com/400x533/6c3468/ffffff?text=Professional+Dress'">
+      <div class="product-overlay">
+        <div class="product-name">Classy Professional Dress</div>
+        <div class="product-tag">Formal · Bespoke</div>
+        <a href="https://wa.me/2348074000290?text=Hi!%20I'm%20interested%20in%20The%20Classy%20Professional%20Dress" target="_blank" class="product-shop-btn" onclick="event.stopPropagation()">Shop Now →</a>
+      </div>
+    </div>
+
+    <!-- ── Chic Mum Dress ── -->
+    <div class="collection-section-label" data-col="mum">
+      <span>The Chic Mum Dress</span>
+      <div class="collection-section-line"></div>
+    </div>
+
+    <div class="product-card" data-col="mum" onclick="openGallery('mum')">
+      <img src="./images/chic mom 3.png" alt="Chic Mum Dress" onerror="this.src='https://via.placeholder.com/400x533/88602c/ffffff?text=Chic+Mum+Dress'">
+      <div class="product-overlay">
+        <div class="product-name">The Chic Mum Dress</div>
+        <div class="product-tag">Elegant · Lifestyle</div>
+        <a href="https://wa.me/2348074000290?text=Hi!%20I'm%20interested%20in%20The%20Chic%20Mum%20Dress" target="_blank" class="product-shop-btn" onclick="event.stopPropagation()">Shop Now →</a>
+      </div>
+    </div>
+    <div class="product-card" data-col="mum" onclick="openGallery('mum')">
+      <img src="./images/chic mom dress 1.png" alt="Chic Mum Dress" onerror="this.src='https://via.placeholder.com/400x533/88602c/ffffff?text=Chic+Mum+Dress'">
+      <div class="product-overlay">
+        <div class="product-name">The Chic Mum Dress</div>
+        <div class="product-tag">Elegant · Lifestyle</div>
+        <a href="https://wa.me/2348074000290?text=Hi!%20I'm%20interested%20in%20The%20Chic%20Mum%20Dress" target="_blank" class="product-shop-btn" onclick="event.stopPropagation()">Shop Now →</a>
+      </div>
+    </div>
+    <div class="product-card" data-col="mum" onclick="openGallery('mum')">
+      <img src="./images/chic mom 2.png" alt="Chic Mum Dress" onerror="this.src='https://via.placeholder.com/400x533/88602c/ffffff?text=Chic+Mum+Dress'">
+      <div class="product-overlay">
+        <div class="product-name">The Chic Mum Dress</div>
+        <div class="product-tag">Elegant · Lifestyle</div>
+        <a href="https://wa.me/2348074000290?text=Hi!%20I'm%20interested%20in%20The%20Chic%20Mum%20Dress" target="_blank" class="product-shop-btn" onclick="event.stopPropagation()">Shop Now →</a>
+      </div>
+    </div>
+    <div class="product-card" data-col="mum" onclick="openGallery('mum')">
+      <img src="./images/chic mom 4.png" alt="Chic Mum Dress" onerror="this.src='https://via.placeholder.com/400x533/88602c/ffffff?text=Chic+Mum+Dress'">
+      <div class="product-overlay">
+        <div class="product-name">The Chic Mum Dress</div>
+        <div class="product-tag">Elegant · Lifestyle</div>
+        <a href="https://wa.me/2348074000290?text=Hi!%20I'm%20interested%20in%20The%20Chic%20Mum%20Dress" target="_blank" class="product-shop-btn" onclick="event.stopPropagation()">Shop Now →</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- GALLERY MODAL -->
+<div class="gallery-modal" id="galleryModal">
+  <div class="gallery-modal-header">
+    <div class="gallery-modal-title" id="galleryTitle">Collection</div>
+    <button class="gallery-close" onclick="closeGallery()">✕</button>
+  </div>
+  <div class="gallery-scroll" id="galleryScroll"></div>
+</div>
+
+<!-- FOUNDER -->
+<section class="founder" id="founder">
+  <div class="founder-inner">
+    <div class="founder-img-wrap fade-up">
+      <div class="founder-img-frame">
+        <div class="founder-img-placeholder">
+          <div class="icon">👩‍🎨</div>
+          <p><img src="./images/mamarukz image1.png" alt="" srcset=""></p>
+        </div>
+      </div>
+      <div class="founder-accent"></div>
+    </div>
+    <div class="founder-content fade-up">
+      <span class="section-tag">Meet Our CEO</span>
+      <h2 class="section-title">Rukayat Idowu</h2>
+      <div class="section-divider"></div>
+      <div class="founder-name">Founder & Creative Director</div>
+      <p class="founder-bio">
+        Hi, my name is Rukayat Idowu, Founder of Mamarukz Couture. Our designs are created for elegance, confidence, comfort and affordability.<br><br>
+        We are committed to creating designs that empower women to express themselves boldly and confidently, no matter the setting. Every garment reflects our passion for craftsmanship, our dedication to accessibility, and our desire to deliver fashion that truly resonates with our customers.<br><br>
+        Welcome to Mamarukz Couture — where elegance meets comfort, confidence, and affordability.
+      </p>
+      <div class="founder-values">
+        <span class="value-chip">✦ Integrity</span>
+        <span class="value-chip">✦ Trustworthy</span>
+        <span class="value-chip">✦ Reliable</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MISSION & VISION -->
+<section class="mission-vision" id="mission">
+  <span class="section-tag">Our Purpose</span>
+  <h2 class="section-title">Mission & Vision</h2>
+  <div class="section-divider center"></div>
+  <div class="mv-grid fade-up">
+    <div class="mv-card">
+      <div class="mv-card-icon">🎯</div>
+      <h3>Our Mission</h3>
+      <p>To help women embrace confidence through timeless, well-tailored premier gowns and corporate wear that fit their body and busy lifestyle.</p>
+    </div>
+    <div class="mv-card">
+      <div class="mv-card-icon">🌍</div>
+      <h3>Our Vision</h3>
+      <p>To be a leading African ready-to-wear brand that delivers modern fashion, known for fit, comfort, and reliability across the continent.</p>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE -->
+<section class="why-choose" id="why">
+  <div class="why-grid">
+    <div class="fade-up">
+      <span class="section-tag">Our Difference</span>
+      <h2 class="section-title">Why Choose Our Design?</h2>
+      <div class="section-divider"></div>
+      <ul class="why-list">
+        <li>
+          <div class="why-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <div>
+            <strong>High-Quality Breathable Fabrics</strong>
+            <p>Carefully selected breathable fabrics that are suitable for your body type and comfortable for everyday wear.</p>
+          </div>
+        </li>
+        <li>
+          <div class="why-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <div>
+            <strong>Restores Confidence</strong>
+            <p>Outfits thoughtfully designed to restore confidence in women experiencing body changes — you deserve to feel beautiful.</p>
+          </div>
+        </li>
+        <li>
+          <div class="why-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <div>
+            <strong>Consistent Sizing</strong>
+            <p>Sizing developed from body measurements of Abuja-based customers — from size 6 to 22 for a perfect, true fit.</p>
+          </div>
+        </li>
+        <li>
+          <div class="why-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <div>
+            <strong>Quality Control & Timely Delivery</strong>
+            <p>Rigorous quality control and consistent timely order fulfillment so you never have to worry about your special occasion.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+    <div class="fade-up">
+      <div class="why-banner">
+        <blockquote>
+          "Women choose Mamarukz Couture because we offer style without stress, fit without frustration, and confidence without compromise."
+        </blockquote>
+        <cite>— Mamarukz Couture Promise</cite>
+        <br><br>
+        <a href="https://wa.me/2348074000290" target="_blank" class="btn-primary" style="display:inline-block">Order Your Piece Today</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div style="text-align:center; margin-bottom:48px;">
+    <span class="section-tag">Got Questions?</span>
+    <h2 class="section-title">Frequently Asked Questions</h2>
+    <div class="section-divider center"></div>
+  </div>
+  <div class="faq-grid">
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        How can I make payment?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">
+          You can make payment via bank transfer:<br>
+          <strong>VANT (Mamarukz Couture) — Account No: 9655744820</strong><br>
+          Bank: Providus Bank<br><br>
+          You can also reach us on WhatsApp for other payment arrangements.
+        </div>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        What sizes are available?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">
+          Our dresses are available in sizes <strong>6 to 22</strong>. Please check the size chart list on our bio for detailed measurements to find your perfect fit.
+        </div>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        Can I make payment in my country's currency?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">
+          Please send us a DM on WhatsApp or our social media pages and we will provide payment details suitable for your location and currency.
+        </div>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        My question is not listed here. What do I do?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">
+          No worries! Send us a DM on WhatsApp at <strong>08074000290</strong> or reach us via our social media pages. We're always happy to help!
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div style="margin-bottom:48px;">
+    <span class="section-tag">Get In Touch</span>
+    <h2 class="section-title">Contact Us</h2>
+    <div class="section-divider"></div>
+  </div>
+  <div class="contact-grid">
+    <div class="fade-up">
+      <div class="contact-info-item">
+        <div class="contact-icon">📍</div>
+        <div>
+          <h4>Location</h4>
+          <p>Nepa Office Tudunwada Lugbe,<br>Abuja, Nigeria</p>
+        </div>
+      </div>
+      <div class="contact-info-item">
+        <div class="contact-icon">📱</div>
+        <div>
+          <h4>Phone / WhatsApp</h4>
+          <a href="tel:08074000290">08074000290</a><br>
+          <a href="tel:08137464346">08137464346</a>
+        </div>
+      </div>
+      <div class="contact-info-item">
+        <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+        <div>
+          <h4>WhatsApp Direct</h4>
+          <a href="https://wa.me/2348074000290" target="_blank">Chat us on WhatsApp →</a>
+        </div>
+      </div>
+      <div class="social-links">
+        <a href="https://wa.me/2348074000290" target="_blank" class="social-btn wa-cta"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+        <a href=" https://www.facebook.com/mamaruks" target="_blank" class="social-btn"><i class="fab fa-facebook"></i> Facebook</a>
+        <a href="https://www.instagram.com/mamaruks_couture?igsh=MXVybTlsajAyeHhncQ==" target="_blank" class="social-btn"><i class="fab fa-instagram"></i> Instagram</a>
+        <a href="https://www.tiktok.com/@mamaruks8?_t=ZS-8uyrxEckhaq&_r=1" target="_blank" class="social-btn"><i class="fab fa-tiktok"></i> TikTok</a>
+      </div>
+    </div>
+    <div class="contact-form fade-up">
+      <h3>Request a Service</h3>
+      <p>Fill out our service request form and our team will get back to you within 24 hours.</p>
+      <a href="https://forms.gle/y9bH95VHrtngiLwXA" target="_blank" class="form-link">📋 Fill Service Request Form</a>
+      <a href="https://wa.me/2348074000290" target="_blank" class="form-link wa-form-link"><i class="fab fa-whatsapp"></i> Chat Us on WhatsApp</a>
+      <p style="font-size:0.78rem; color:#888; text-align:center; margin-top:8px;">We typically respond within a few hours</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="#" class="footer-logo">
+        <img src="./images/Mamarukz_Couture_Logo-removebg-preview.png" alt="Mamarukz Couture">
+      </a>
+      <p class="footer-tagline">Excellence in Every Stitch</p>
+    </div>
+    <div>
+      <div class="footer-heading">Our Services</div>
+      <ul class="footer-links">
+        <li><a href="#collections" onclick="showCollection('corporate', document.querySelector('.tab-btn:nth-child(2)'))">The Young Corporate Dress</a></li>
+        <li><a href="#collections" onclick="showCollection('professional', document.querySelector('.tab-btn:nth-child(3)'))">The Classy Professional Dress</a></li>
+        <li><a href="#collections" onclick="showCollection('mum', document.querySelector('.tab-btn:nth-child(4)'))">The Chic Mum Dress</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-heading">Contact</div>
+      <ul class="footer-links">
+        <li><a href="#">Nepa Office Tudunwada Lugbe, Abuja</a></li>
+        <li><a href="tel:08074000290">08074000290</a></li>
+        <li><a href="tel:08137464346">08137464346</a></li>
+        <li><a href="https://wa.me/2348074000290" target="_blank">WhatsApp Us</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-heading">Follow Us</div>
+      <ul class="footer-links">
+        <li><a href=" https://www.facebook.com/mamaruks" target="_blank"><i class="fab fa-facebook"></i> Facebook</a></li>
+        <li><a href="https://www.tiktok.com/@mamaruks8?_t=ZS-8uyrxEckhaq&_r=1" target="_blank"><i class="fab fa-tiktok"></i> TikTok</a></li>
+        <li><a href="https://www.instagram.com/mamaruks_couture?igsh=MXVybTlsajAyeHhncQ==" target="_blank"><i class="fab fa-instagram"></i> Instagram</a></li>
+        <li><a href="https://www.linkedin.com/in/rukayat-idowu-salman-5b089b235" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>Copyright © 2026 <span>Mamarukz Couture</span>. All rights reserved.</p>
+    <p>Made with <span>♥</span> in Abuja, Nigeria</p>
+  </div>
+</footer>
+
+<!-- FLOATING CHAT -->
+<div class="chat-bubble">
+  <div class="chat-label"><i class="fab fa-whatsapp"></i> Need Help? Chat us</div>
+  <a href="https://wa.me/2348074000290" target="_blank" class="chat-btn" title="Chat on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
